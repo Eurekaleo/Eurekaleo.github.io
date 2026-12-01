@@ -273,6 +273,33 @@
   ],
   "publications": [
     {
+      "id": "paper-aaaworld",
+      "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+      "authors_html": "Pengfei Zhou, Yixing Ma, Weidong Tang, Hexin Wang, …, <strong>Meng Luo</strong>, …, Wangbo Zhao, Yang You",
+      "venue": "arXiv",
+      "year": 2026,
+      "recognitions": [],
+      "image": "assets/images/aaaworld.png",
+      "image_dimensions": {
+        "width": 1240,
+        "height": 700
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.38800"
+        },
+        {
+          "label": "Project Page",
+          "url": "https://bench.cardinal-agi.com/aaaworld/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/InfRec-Cardinal/AAAWorld"
+        }
+      ]
+    },
+    {
       "id": "paper-physical-world-agent",
       "title": "When the World Is the Test Suite: Agentic Intelligence for the Physical World",
       "authors_html": "Kaixin Li, <strong>Meng Luo</strong>, Yanlin Li, Yuchen Tian, Xiang Liu, Xiangru Jian, Yan Yang, Zhiheng Xi, Yang Zhang, Ziyang Luo, Mingfei Cheng, Hongzhan Lin",

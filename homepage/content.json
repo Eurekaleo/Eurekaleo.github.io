@@ -61,13 +61,6 @@
   },
   "news": [
     {
-      "id": "news-physical-world-agent",
-      "date": "2026.11",
-      "headline": "Release a Survey on Physical World Agents",
-      "title": "When the World Is the Test Suite: Agentic Intelligence for the Physical World",
-      "url": "https://physicalworldagent.github.io/"
-    },
-    {
       "id": "news-01",
       "date": "2026.10",
       "headline": "Release a Survey on Video World Model",

@@ -271,7 +271,9 @@
       "authors_html": "Pengfei Zhou, Yixing Ma, Weidong Tang, Hexin Wang, Shuo Liang, Yi Zhang, Ruizhi Qiu, <strong>Meng Luo</strong>, …, Wangbo Zhao, Yang You",
       "venue": "arXiv",
       "year": 2026,
-      "recognitions": [],
+      "recognitions": [
+        "HF Daily Paper #1"
+      ],
       "image": "assets/images/aaaworld.png",
       "image_dimensions": {
         "width": 1240,

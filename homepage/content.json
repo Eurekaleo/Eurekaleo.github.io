@@ -266,6 +266,29 @@
   ],
   "publications": [
     {
+      "id": "paper-3d-coding",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "authors_html": "Junwei He, Hongbo Ma, Qinfeng Xiao, Jiakui Hu, Heyuan Li, Xiangchen Yin, <strong>Meng Luo</strong>, …<br><span class=\"senior-advisors\">Senior advisors: Yiwu Zhong, Xiaoguang Han, Chenfanfu Jiang, Houqiang Li, Ping Luo, Marc Pollefeys, Luc Van Gool</span>",
+      "venue": "arXiv",
+      "year": 2026,
+      "recognitions": [],
+      "image": "assets/images/3d-coding.png",
+      "image_dimensions": {
+        "width": 840,
+        "height": 507
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.17181"
+        },
+        {
+          "label": "Project Page",
+          "url": "https://halley-lab.github.io/3d-coding/"
+        }
+      ]
+    },
+    {
       "id": "paper-aaaworld",
       "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
       "authors_html": "Pengfei Zhou, Yixing Ma, Weidong Tang, Hexin Wang, Shuo Liang, Yi Zhang, Ruizhi Qiu, <strong>Meng Luo</strong>, …, Wangbo Zhao, Yang You",
@@ -373,7 +396,12 @@
         "width": 1627,
         "height": 932
       },
-      "links": []
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.09789"
+        }
+      ]
     },
     {
       "id": "paper-02",

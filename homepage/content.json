@@ -268,14 +268,14 @@
     {
       "id": "paper-3d-coding",
       "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
-      "authors_html": "Junwei He, Hongbo Ma, Qinfeng Xiao, Jiakui Hu, Heyuan Li, Xiangchen Yin, <strong>Meng Luo</strong>, …<br><span class=\"senior-advisors\">Senior advisors: Yiwu Zhong, Xiaoguang Han, Chenfanfu Jiang, Houqiang Li, Ping Luo, Marc Pollefeys, Luc Van Gool</span>",
+      "authors_html": "Junwei He, Hongbo Ma, Qinfeng Xiao, Jiakui Hu, Heyuan Li, Xiangchen Yin, <strong>Meng Luo</strong>, …<br><span class=\"senior-advisors\">Yiwu Zhong, Xiaoguang Han, Chenfanfu Jiang, Houqiang Li, Ping Luo, Marc Pollefeys, Luc Van Gool</span>",
       "venue": "arXiv",
       "year": 2026,
       "recognitions": [],
-      "image": "assets/images/3d-coding.png",
+      "image": "assets/images/3d-coding-teaser.png",
       "image_dimensions": {
-        "width": 840,
-        "height": 507
+        "width": 1920,
+        "height": 756
       },
       "links": [
         {

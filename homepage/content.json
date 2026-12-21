@@ -266,6 +266,29 @@
   ],
   "publications": [
     {
+      "id": "paper-arc-agi-3d",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "authors_html": "Haoyuan Chen, Shuo Liang, Hexin Wang, Yixing Ma, Zhongjie Lao, Hongzhan Lin, Enqiao Lu, Guangyang Wu, Zeyu Liang, <strong>Meng Luo</strong>, …, Jun Cheng, Pengfei Zhou",
+      "venue": "arXiv",
+      "year": 2026,
+      "recognitions": [],
+      "image": "assets/images/arc-agi-3d.png",
+      "image_dimensions": {
+        "width": 1920,
+        "height": 1022
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.28817"
+        },
+        {
+          "label": "Project Page",
+          "url": "https://www.cardinal-agi.com/benchmark/arc-agi-3d"
+        }
+      ]
+    },
+    {
       "id": "paper-3d-coding",
       "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
       "authors_html": "Junwei He, Hongbo Ma, Qinfeng Xiao, Jiakui Hu, Heyuan Li, Xiangchen Yin, <strong>Meng Luo</strong>, …<br><span class=\"senior-advisors\">Yiwu Zhong, Xiaoguang Han, Chenfanfu Jiang, Houqiang Li, Ping Luo, Marc Pollefeys, Luc Van Gool</span>",

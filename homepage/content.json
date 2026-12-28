@@ -279,12 +279,8 @@
       },
       "links": [
         {
-          "label": "Play",
-          "url": "https://code2city.pages.dev/"
-        },
-        {
-          "label": "GitHub",
-          "url": "https://github.com/UrbanSphereLab/Code2City"
+          "label": "Project Page",
+          "url": "https://code2city-project.pages.dev/"
         }
       ]
     },

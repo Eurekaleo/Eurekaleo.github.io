@@ -37,6 +37,8 @@ def validate_content():
     for item in D['news']:
         if not re.fullmatch(r'\d{4}\.(0[1-9]|1[0-2])', item['date']):
             raise ValueError(f'news {item["id"]}: use a date such as 2026.09.')
+    if not re.fullmatch(r'\d{4}\.(0[1-9]|1[0-2])', D['news_archive']['before']):
+        raise ValueError('news_archive: use a month such as 2026.06 for "before".')
     images = [P['avatar'], S['favicon'], S['share_image']]
     images += [p['image'] for p in D['publications']]
     images += [e['logo'] for e in D['professional_experience']]
@@ -119,8 +121,8 @@ contacts = ''.join(link(c.get('url') or 'mailto:' + P['email'], icon(c['icon']) 
 honors = ''.join(f'<div class="honor-group"><h4>{E(g["label"])}</h4><ul>{"".join(f"<li><time>{h['year']}</time><span>{inline_text(h['description'])}</span></li>" for h in g["items"])}</ul></div>' for g in D['honors']['groups'])
 scholar = next((c['url'] for c in P['contacts'] if c['icon'] == 'scholar'), None)
 scholar_link = link(scholar, E(L['scholar']) + ' ' + icon('external'), 'scholar-link') if scholar else ''
-visible_news = [n for n in D['news'] if int(n['date'][:4]) >= D['news_archive']['before_year']]
-older_news = [n for n in D['news'] if int(n['date'][:4]) < D['news_archive']['before_year']]
+visible_news = [n for n in D['news'] if n['date'] >= D['news_archive']['before']]
+older_news = [n for n in D['news'] if n['date'] < D['news_archive']['before']]
 archive_label = D['news_archive']['label'].replace('{count}', str(len(older_news)))
 service = ''.join(f'<li>{inline_text(item)}</li>' for item in D['academic_service'])
 

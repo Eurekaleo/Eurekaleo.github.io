@@ -56,8 +56,8 @@
     "back_to_top": "Back to top ↑"
   },
   "news_archive": {
-    "before_year": 2026,
-    "label": "2025 and earlier ({count} updates)"
+    "before": "2026.06",
+    "label": "Earlier updates ({count})"
   },
   "news": [
     {
@@ -331,7 +331,9 @@
       "authors_html": "Junwei He, Hongbo Ma, Qinfeng Xiao, Jiakui Hu, Heyuan Li, Xiangchen Yin, <strong>Meng Luo</strong>, …<br><span class=\"senior-advisors\">Yiwu Zhong, Xiaoguang Han, Chenfanfu Jiang, Houqiang Li, Ping Luo, Marc Pollefeys, Luc Van Gool</span>",
       "venue": "arXiv",
       "year": 2026,
-      "recognitions": [],
+      "recognitions": [
+        "HF Daily Paper #1"
+      ],
       "image": "assets/images/3d-coding-teaser.png",
       "image_dimensions": {
         "width": 1920,

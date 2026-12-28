@@ -291,7 +291,7 @@
     {
       "id": "project-urbandev",
       "title": "UrbanDev: Growing 3D Cities into Worlds for Multi-Agent Play",
-      "authors_html": "<strong>Meng Luo</strong>, …<br>Island cities grow month by month from one plan, which becomes both a 3D world and a game for language-model agents.",
+      "authors_html": "<strong>Meng Luo</strong>, …<br>A unified framework for generating 3D cities and studying how AI agents interact in them.",
       "venue": "Project",
       "year": 2026,
       "recognitions": [],

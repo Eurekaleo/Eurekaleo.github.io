@@ -267,8 +267,8 @@
   "publications": [
     {
       "id": "project-code2city",
-      "title": "Code2City: Real Cities to Walk, Ride and Drive in, Written as Code",
-      "authors_html": "Coding agents turn open map data into real city districts that you can explore in your browser, from London and Hong Kong to Tokyo and San Francisco.",
+      "title": "Code2City: Growing Explorable Real-World Cities from Open Data with Coding Agents",
+      "authors_html": "Coding agents turn open map data into real city districts that you can explore in your browser.",
       "venue": "Project",
       "year": 2026,
       "recognitions": [],

@@ -279,6 +279,10 @@
       },
       "links": [
         {
+          "label": "UrbanSphere",
+          "url": "https://github.com/UrbanSphereLab"
+        },
+        {
           "label": "Project Page",
           "url": "https://code2city-project.pages.dev/"
         }

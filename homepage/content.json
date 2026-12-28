@@ -61,6 +61,13 @@
   },
   "news": [
     {
+      "id": "news-code2city",
+      "date": "2026.12",
+      "headline": "Release a Project on Explorable Real-World Cities",
+      "title": "Code2City: Growing Explorable Real-World Cities from Open Data with Coding Agents",
+      "url": "https://code2city.pages.dev/"
+    },
+    {
       "id": "news-01",
       "date": "2026.10",
       "headline": "Release a Survey on Video World Model",
@@ -268,7 +275,7 @@
     {
       "id": "project-code2city",
       "title": "Code2City: Growing Explorable Real-World Cities from Open Data with Coding Agents",
-      "authors_html": "Coding agents turn open map data into real city districts that you can explore in your browser.",
+      "authors_html": "<strong>Meng Luo</strong>, …<br>Coding agents turn open map data into real city districts that you can explore in your browser.",
       "venue": "Project",
       "year": 2026,
       "recognitions": [],

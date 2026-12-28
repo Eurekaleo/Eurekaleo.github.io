@@ -300,7 +300,12 @@
         "width": 1920,
         "height": 724
       },
-      "links": []
+      "links": [
+        {
+          "label": "UrbanSphere",
+          "url": "https://github.com/UrbanSphereLab"
+        }
+      ]
     },
     {
       "id": "paper-arc-agi-3d",

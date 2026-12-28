@@ -266,6 +266,29 @@
   ],
   "publications": [
     {
+      "id": "project-code2city",
+      "title": "Code2City: Real Cities to Walk, Ride and Drive in, Written as Code",
+      "authors_html": "Coding agents turn open map data into real city districts that you can explore in your browser, from London and Hong Kong to Tokyo and San Francisco.",
+      "venue": "Project",
+      "year": 2026,
+      "recognitions": [],
+      "image": "assets/images/code2city.webp",
+      "image_dimensions": {
+        "width": 1920,
+        "height": 724
+      },
+      "links": [
+        {
+          "label": "Play",
+          "url": "https://code2city.pages.dev/"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/UrbanSphereLab/Code2City"
+        }
+      ]
+    },
+    {
       "id": "paper-arc-agi-3d",
       "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
       "authors_html": "Haoyuan Chen, Shuo Liang, Hexin Wang, …, <strong>Meng Luo</strong>, …, Wangbo Zhao, Lei Wang, Jun Cheng, Pengfei Zhou",

@@ -266,6 +266,29 @@
   ],
   "publications": [
     {
+      "id": "paper-unipr",
+      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+      "authors_html": "Yanlin Li, Hongzhan Lin, <strong>Meng Luo</strong>, Mong-Li Lee, Wynne Hsu",
+      "venue": "arXiv",
+      "year": 2026,
+      "recognitions": [],
+      "image": "assets/images/unipr.webp",
+      "image_dimensions": {
+        "width": 1600,
+        "height": 593
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.48314"
+        },
+        {
+          "label": "Project Page",
+          "url": "https://omni-galaxies.github.io/UniPR/"
+        }
+      ]
+    },
+    {
       "id": "project-code2city",
       "title": "Code2City: Growing Explorable Real-World Cities from Open Data with Coding Agents",
       "authors_html": "<strong>Meng Luo</strong>, …<br>Coding agents turn open map data into real city districts that you can explore in your browser.",

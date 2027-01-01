@@ -61,6 +61,13 @@
   },
   "news": [
     {
+      "id": "news-worldmaking",
+      "date": "2027.01",
+      "headline": "Release a Gallery of Frontier AI Creations",
+      "title": "Worldmaking: 192 Games, Cities, Machines, and Science Pieces Made with Ten Frontier Models",
+      "url": "https://eurekaleo.github.io/worldmaking/?lang=en"
+    },
+    {
       "id": "news-01",
       "date": "2026.10",
       "headline": "Release a Survey on Video World Model",
